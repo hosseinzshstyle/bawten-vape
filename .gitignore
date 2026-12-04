@@ -1,0 +1,37 @@
+# dependencies
+node_modules/
+site/node_modules/
+
+# Next.js build output
+.next/
+site/.next/
+out/
+site/out/
+
+# secrets and runtime data (never commit)
+site/data/secret.txt
+site/data/admin.json
+site/data/users.json
+site/data/orders.json
+site/data/receipts/
+
+# env
+.env
+.env.local
+.env.*.local
+
+# project-only files (not needed for deployment)
+.claude/
+.freebuff/
+brief/
+references/
+assets/
+tools/
+AGENTS.md
+DESIGN.md
+skills-lock.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
