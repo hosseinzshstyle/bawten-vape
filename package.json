@@ -1,0 +1,8 @@
+{
+  "name": "bawten-vape-deploy",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix site ci && npm --prefix site run build",
+    "start": "npm --prefix site run start"
+  }
+}
